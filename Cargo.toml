@@ -11,7 +11,6 @@ repository = "https://git.sr.ht/~maunke/odesign"
 keywords = ["sffs", "statistics", "feature-selection", "optimal-design"]
 categories = ["science"]
 license = "MIT OR Apache-2.0"
-homepage = "https://odesign.rs"
 rust-version = "1.93.0"
 
 [workspace.dependencies]

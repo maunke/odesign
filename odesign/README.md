@@ -12,9 +12,8 @@ There are at least these following use cases:
 
 ## Get started
 
-Please have a look at the book on [odesign.rs](https://odesign.rs) for a high
-level introduction and theoretical background and at the docs on
-[docs.rs/odesign](https://docs.rs/odesign) for the implementation details.
+Please have a look at the docs on [docs.rs/odesign](https://docs.rs/odesign) for
+the implementation details.
 
 ## Basic Example
 
